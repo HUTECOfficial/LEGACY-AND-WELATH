@@ -1,0 +1,1 @@
+-- Base de datos vacía - Sin datos de ejemplo
